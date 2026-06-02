@@ -1,0 +1,46 @@
+Dataset,Kernel Size,Feature Dimension,Accuracy,AUC,Precision,Recall,F1
+Covid-19 Image Dataset,1,16,0.8254,0.9305,0.8152,0.8148,0.8092
+Covid-19 Image Dataset,1,32,0.8571,0.9464,0.8429,0.8457,0.844
+Covid-19 Image Dataset,1,64,0.9206,0.9656,0.9275,0.9136,0.9114
+Covid-19 Image Dataset,1,128,0.873,0.9709,0.8611,0.8642,0.8614
+Covid-19 Image Dataset,1,256,0.8413,0.9582,0.8254,0.8272,0.8252
+Covid-19 Image Dataset,3,16,0.9048,0.9861,0.8918,0.8951,0.8931
+Covid-19 Image Dataset,3,32,0.8571,0.968,0.8421,0.8457,0.843
+Covid-19 Image Dataset,3,64,0.8889,0.9721,0.8783,0.8765,0.877
+Covid-19 Image Dataset,3,128,0.873,0.9767,0.858,0.858,0.858
+Covid-19 Image Dataset,5,16,0.8889,0.9795,0.8737,0.8704,0.8717
+Covid-19 Image Dataset,5,32,0.9048,0.9919,0.9019,0.8951,0.8944
+Covid-19 Image Dataset,5,64,0.8889,0.9878,0.8783,0.8765,0.877
+Covid-19 Image Dataset,7,16,0.9524,0.9926,0.9538,0.9568,0.9541
+Covid-19 Image Dataset,7,32,0.9048,0.9864,0.8951,0.8951,0.8951
+Covid-19 Image Dataset,9,16,0.8571,0.9599,0.8492,0.8519,0.8479
+Brain Tumor Classification MRI Images,1,16,0.8956,0.9732,0.88,0.8968,0.8866
+Brain Tumor Classification MRI Images,1,32,0.9054,0.9751,0.8917,0.9108,0.8987
+Brain Tumor Classification MRI Images,1,64,0.9184,0.9786,0.9053,0.9244,0.9128
+Brain Tumor Classification MRI Images,1,128,0.9005,0.9775,0.8864,0.8973,0.8912
+Brain Tumor Classification MRI Images,1,256,0.9135,0.9746,0.9002,0.9185,0.9075
+Brain Tumor Classification MRI Images,3,16,0.8989,0.9725,0.8832,0.9015,0.8901
+Brain Tumor Classification MRI Images,3,32,0.9201,0.9877,0.9073,0.9208,0.9131
+Brain Tumor Classification MRI Images,3,64,0.9331,0.9889,0.9228,0.929,0.9257
+Brain Tumor Classification MRI Images,3,128,0.9396,0.9879,0.9291,0.9384,0.9334
+Brain Tumor Classification MRI Images,5,16,0.925,0.9838,0.912,0.9267,0.9182
+Brain Tumor Classification MRI Images,5,32,0.9299,0.986,0.9179,0.932,0.9239
+Brain Tumor Classification MRI Images,5,64,0.9478,0.9917,0.9395,0.9431,0.9412
+Brain Tumor Classification MRI Images,7,16,0.925,0.9873,0.9143,0.9213,0.9176
+Brain Tumor Classification MRI Images,7,32,0.9462,0.9891,0.9357,0.9496,0.9418
+Brain Tumor Classification MRI Images,9,16,0.9315,0.9892,0.9205,0.9314,0.9254
+Breast Ultrasound Images Dataset,1,16,0.5385,0.7268,0.5652,0.6153,0.5386
+Breast Ultrasound Images Dataset,1,32,0.5577,0.8133,0.5677,0.6268,0.5586
+Breast Ultrasound Images Dataset,1,64,0.5833,0.8154,0.5814,0.6468,0.5824
+Breast Ultrasound Images Dataset,1,128,0.6026,0.81,0.5862,0.6451,0.5953
+Breast Ultrasound Images Dataset,1,256,0.5897,0.8286,0.5967,0.6506,0.5873
+Breast Ultrasound Images Dataset,3,16,0.6795,0.861,0.668,0.7459,0.6776
+Breast Ultrasound Images Dataset,3,32,0.6218,0.8339,0.6073,0.6695,0.6148
+Breast Ultrasound Images Dataset,3,64,0.6987,0.8861,0.6847,0.7615,0.6984
+Breast Ultrasound Images Dataset,3,128,0.6923,0.8803,0.6684,0.7331,0.6833
+Breast Ultrasound Images Dataset,5,16,0.6923,0.8643,0.6679,0.7154,0.6833
+Breast Ultrasound Images Dataset,5,32,0.6667,0.8518,0.6474,0.713,0.6622
+Breast Ultrasound Images Dataset,5,64,0.7436,0.8934,0.7242,0.7716,0.7416
+Breast Ultrasound Images Dataset,7,16,0.75,0.8747,0.7238,0.7587,0.738
+Breast Ultrasound Images Dataset,7,32,0.8013,0.9012,0.7791,0.7891,0.7832
+Breast Ultrasound Images Dataset,9,16,0.75,0.8844,0.7261,0.784,0.7455
